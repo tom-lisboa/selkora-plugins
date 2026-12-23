@@ -1,10 +1,44 @@
 {
   "name": "selkora-plugins",
-  "interface": { "displayName": "Selkora" },
-  "plugins": [{
-    "name": "selkora",
-    "source": { "source": "local", "path": "./plugins/selkora" },
-    "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
-    "category": "Productivity"
-  }]
+  "interface": {
+    "displayName": "Selkora"
+  },
+  "plugins": [
+    {
+      "name": "selkora",
+      "source": {
+        "source": "local",
+        "path": "./plugins/selkora"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "selkora-windows",
+      "source": {
+        "source": "local",
+        "path": "./plugins/selkora-windows"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "selkora-windows-arm64",
+      "source": {
+        "source": "local",
+        "path": "./plugins/selkora-windows-arm64"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
 }

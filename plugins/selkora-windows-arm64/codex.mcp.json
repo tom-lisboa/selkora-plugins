@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "selkora": {
+      "command": "./runtime/selkora.exe",
+      "args": [
+        "codex"
+      ],
+      "cwd": "."
+    }
+  }
+}

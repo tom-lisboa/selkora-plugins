@@ -1,9 +1,8 @@
 {
   "mcpServers": {
     "selkora": {
-      "command": "node",
+      "command": "./runtime/selkora",
       "args": [
-        "servidor.mjs",
         "codex"
       ],
       "cwd": "."

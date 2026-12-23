@@ -1,13 +1,18 @@
 {
   "name": "selkora",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Vincule o Codex à Selkora e confira o atendente e a memória neste computador.",
-  "author": { "name": "Selkora" },
+  "author": {
+    "name": "Selkora"
+  },
   "skills": "./skills/",
   "mcpServers": "./codex.mcp.json",
   "interface": {
-    "displayName": "Selkora",
+    "displayName": "Selkora · Mac e Linux",
     "shortDescription": "Memória da empresa e atendimento no WhatsApp",
-    "defaultPrompt": ["Conectar minha empresa à Selkora", "Verificar a conexão da Selkora"]
+    "defaultPrompt": [
+      "Conectar minha empresa à Selkora",
+      "Verificar a conexão da Selkora"
+    ]
   }
 }

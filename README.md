@@ -1,38 +1,51 @@
 # Selkora para Claude Code e Codex
 
-Use **Conectar minha empresa à Selkora** no chat do computador que ficará ligado. O plugin abre a página do provedor. No Windows e Linux, confira o instalador na página. No Mac, use somente se já tiver o aplicativo instalado. A distribuição para macOS ainda está em preparação. É preciso ter o CLI escolhido autenticado e o Selkora Conectar instalado para continuar com o chat fechado.
+O plugin já inclui a conexão, a sincronização da memória e o atendimento do WhatsApp. Você pode usar essa modalidade sem instalar o **Selkora Conectar** e sem Node.js.
 
-Confira a empresa e o código nas duas janelas. Para sincronizar, marque **Sincronizar a memória com uma pasta** e escolha apenas material que possa compartilhar com o provedor. Código é opcional. A memória gera rascunhos e consome cota. A escolha de provedor vale para toda a empresa. Se a IA já estiver ativa no WhatsApp, pause antes de testar.
+## Começar
 
-Use **Verificar a conexão da Selkora** para ler o sinal local. O diagnóstico requer Node.js 18 ou posterior e uma versão do conector que emita esse sinal. Sem Node, use o link oferecido pela skill. O número e o envio automático são conferidos na Selkora. Remover o plugin não revoga o vínculo. Para isso, acesse **Perfil → Segurança → Computadores conectados**.
+1. No computador que ficará ligado, use o Claude Code ou o Codex com login ativo e suporte a plugins locais. A ferramenta de linha de comando do provedor precisa estar disponível para o plugin. A conta deve permitir esse uso.
+2. Adicione o catálogo `https://github.com/tom-lisboa/selkora-plugins.git` em **Plugins**, se o cliente oferecer essa opção. Escolha só a versão do seu sistema. No Claude Code também é possível digitar `/plugin marketplace add tom-lisboa/selkora-plugins` no chat e escolher o plugin em `/plugin`. Se o seu ambiente não permitir adicionar catálogos pela interface, peça à equipe responsável que disponibilize o catálogo.
+3. Em uma conversa local, peça **Conectar minha empresa à Selkora**. Na aba aberta, confira a empresa e o provedor. Se quiser, marque **Sincronizar a memória com uma pasta**. Escolha somente documentos que possa compartilhar. Incluir código é opcional.
+4. Digite o código mostrado pelo plugin apenas na aba de **app.selkora.ai** que acabou de abrir. Confirme no computador, escolha a pasta se solicitada e clique em **Autorizar este computador**. Nunca passe o código, senha ou token no chat.
+5. Peça **Verificar a conexão da Selkora**. Confira também o número e as respostas automáticas no WhatsApp da Selkora. O vínculo não ativa o envio. Se a IA já estiver ativa, ela poderá responder.
 
-## Instalação pelo catálogo da Selkora
+## Enquanto o plugin está ativo
 
-Use o cliente local com suporte a plugins e Git disponível. O catálogo é mantido pela Selkora, com o mesmo plugin para os dois provedores. Instale só no cliente que vai usar.
+Mantenha o computador acordado, com internet e a sessão do plugin ativa. O cliente pode descarregar o plugin ao fechar a conversa ou entrar em suspensão. Ao iniciar outra sessão, o plugin tenta retomar o vínculo. Não há serviço instalado no sistema. Para revogar o acesso, use **Perfil → Segurança → Computadores conectados**. Se usava o aplicativo independente, verifique a conexão antiga antes de trocar. Ele tem um vínculo separado.
 
-### Claude Code
+O plugin usa o cofre do sistema e o provedor selecionado. Ele processa conversas e pode enviar trechos dos documentos autorizados ao provedor, consumindo cota. As descobertas ficam em rascunho para revisão. O diagnóstico no chat mostra apenas o estado local. Um novo vínculo de memória substitui a fonte anterior da empresa.
 
-No chat, adicione o catálogo e instale o plugin, uma linha de cada vez.
+## Versão de teste
 
-```
-/plugin marketplace add tom-lisboa/selkora-plugins
-/plugin install selkora@selkora-plugins
-/reload-plugins
-```
+| Sistema | Plugin |
+| --- | --- |
+| macOS 13 ou posterior, Intel ou Apple Silicon, e Linux x64 ou ARM64 | selkora |
+| Windows x64 | selkora-windows |
+| Windows ARM64 | selkora-windows-arm64 |
 
-### Codex
-
-Em **Plugins**, adicione o catálogo `https://github.com/tom-lisboa/selkora-plugins.git` se essa opção estiver disponível. Selecione **Selkora** e instale. Para quem usa a linha de comando do Codex, a instalação equivalente é
-
-```sh
-codex plugin marketplace add https://github.com/tom-lisboa/selkora-plugins.git
-codex plugin add selkora@selkora-plugins
-```
-
-Abra uma conversa nova no computador conectado. Para conferir um vínculo existente, peça **Verificar a conexão da Selkora**. Mantenha o computador acordado e o Selkora Conectar em execução. Os instaladores de Windows e Linux precisam de validação no seu ambiente.
-
-## Privacidade
-
-O plugin abre a Selkora e consulta um sinal local de atividade. Não lê seus documentos nem envia mensagens. O aplicativo separado processa a pasta autorizada e mantém o atendimento conforme as permissões da empresa. Nunca envie códigos ou senhas no chat.
+A distribuição é pelo catálogo próprio da Selkora. Os componentes nativos ainda não têm notarização da Apple nem assinatura de distribuidor do Windows. Windows e Linux aguardam validação em máquinas reais. Respeite as proteções do sistema se houver bloqueio. No Linux, a sessão gráfica precisa de Zenity, secret-tool e xdg-open.
 
 © Selkora. Todos os direitos reservados.
+
+### Instalação rápida pelo chat do Claude Code
+
+Em versões compatíveis, use apenas a linha do seu sistema no chat do Claude Code.
+
+**Mac ou Linux**
+
+```
+/plugin install selkora --marketplace tom-lisboa/selkora-plugins
+```
+
+**Windows x64**
+
+```
+/plugin install selkora-windows --marketplace tom-lisboa/selkora-plugins
+```
+
+**Windows ARM64**
+
+```
+/plugin install selkora-windows-arm64 --marketplace tom-lisboa/selkora-plugins
+```

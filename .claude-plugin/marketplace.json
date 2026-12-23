@@ -7,7 +7,17 @@
     {
       "name": "selkora",
       "source": "./plugins/selkora",
-      "description": "Conecte o Claude Code ao atendimento e à memória da empresa."
+      "description": "Selkora para Mac e Linux. Atendimento e memória pelo plugin."
+    },
+    {
+      "name": "selkora-windows",
+      "source": "./plugins/selkora-windows",
+      "description": "Selkora para Windows. Atendimento e memória pelo plugin."
+    },
+    {
+      "name": "selkora-windows-arm64",
+      "source": "./plugins/selkora-windows-arm64",
+      "description": "Selkora para Windows ARM64. Atendimento e memória pelo plugin."
     }
   ],
   "metadata": {

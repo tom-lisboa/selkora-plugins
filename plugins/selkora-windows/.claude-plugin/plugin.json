@@ -1,0 +1,21 @@
+{
+  "name": "selkora-windows",
+  "version": "0.3.0",
+  "description": "Vincule o Claude Code à Selkora e confira o atendente e a memória neste computador.",
+  "author": {
+    "name": "Selkora"
+  },
+  "mcpServers": {
+    "selkora": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/runtime/selkora.exe",
+      "args": [
+        "claude"
+      ]
+    }
+  },
+  "network": {
+    "hosts": [
+      "app.selkora.ai"
+    ]
+  }
+}

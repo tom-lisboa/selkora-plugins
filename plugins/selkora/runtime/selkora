@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+case "$(/usr/bin/uname -s)-$(/usr/bin/uname -m)" in
+  Darwin-arm64) motor=darwin-arm64 ;;
+  Darwin-x86_64) motor=darwin-amd64 ;;
+  Linux-aarch64|Linux-arm64) motor=linux-arm64 ;;
+  Linux-x86_64) motor=linux-amd64 ;;
+  *) exit 2 ;;
+esac
+exec "${0%/*}/$motor" "$@"
