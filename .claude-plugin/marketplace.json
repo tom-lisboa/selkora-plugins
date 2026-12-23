@@ -1,0 +1,16 @@
+{
+  "name": "selkora-plugins",
+  "owner": {
+    "name": "Selkora"
+  },
+  "plugins": [
+    {
+      "name": "selkora",
+      "source": "./plugins/selkora",
+      "description": "Conecte o Claude Code ao atendimento e à memória da empresa."
+    }
+  ],
+  "metadata": {
+    "description": "Atendimento e memória empresarial da Selkora."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "selkora": {
+      "command": "node",
+      "args": [
+        "servidor.mjs",
+        "codex"
+      ],
+      "cwd": "."
+    }
+  }
+}

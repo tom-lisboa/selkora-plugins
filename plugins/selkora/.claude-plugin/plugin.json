@@ -1,0 +1,22 @@
+{
+  "name": "selkora",
+  "version": "0.2.0",
+  "description": "Vincule o Claude Code à Selkora e confira o atendente e a memória neste computador.",
+  "author": {
+    "name": "Selkora"
+  },
+  "mcpServers": {
+    "selkora": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servidor.mjs",
+        "claude"
+      ]
+    }
+  },
+  "network": {
+    "hosts": [
+      "app.selkora.ai"
+    ]
+  }
+}

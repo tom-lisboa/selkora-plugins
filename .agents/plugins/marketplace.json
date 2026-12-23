@@ -1,0 +1,10 @@
+{
+  "name": "selkora-plugins",
+  "interface": { "displayName": "Selkora" },
+  "plugins": [{
+    "name": "selkora",
+    "source": { "source": "local", "path": "./plugins/selkora" },
+    "policy": { "installation": "AVAILABLE", "authentication": "ON_USE" },
+    "category": "Productivity"
+  }]
+}
