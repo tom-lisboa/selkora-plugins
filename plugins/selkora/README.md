@@ -10,6 +10,14 @@ O plugin já inclui a conexão, a sincronização da memória e o atendimento do
 4. Digite o código mostrado pelo plugin apenas na aba de **app.selkora.ai** que acabou de abrir. Confirme no computador, escolha a pasta se solicitada e clique em **Autorizar este computador**. Nunca passe o código, senha ou token no chat.
 5. Peça **Verificar a conexão da Selkora**. Confira também o número e as respostas automáticas no WhatsApp da Selkora. O vínculo não ativa o envio. Se a IA já estiver ativa, ela poderá responder.
 
+## Radar comercial
+
+A partir da versão 0.5.0, com o backend atualizado e a memória autorizada, peça **Compare Inpasa e Fosnor com a memória da minha empresa**. Se já usa o plugin, atualize o catálogo e o plugin, depois abra uma nova sessão no mesmo computador e provedor. O vínculo salvo é retomado automaticamente. O Codex e o Claude Code mantêm vínculos separados.
+
+O piloto cobre apenas a ampliação da Inpasa e a rota de transporte da Fosnor (Galvani). Cada análise traz a fonte do INEMA, o que combina com a oferta e o que falta confirmar. O Radar usa sinais da ficha confirmada e dos produtos aprovados com revisão em dia. Rascunhos ficam de fora. Nenhuma consulta envia mensagens ou cria leads no CRM.
+
+Para simular receita anual, informe quantidade, capacidade livre, preço e custo variável por unidade. Use lotes de fornecimento de silos para a Inpasa ou toneladas transportadas para a Fosnor. A simulação é uma hipótese. A margem de contribuição exclui custos fixos e impostos.
+
 ## Caminho do lead
 
 Na Selkora, abra **Conhecer minha empresa** e confirme a ficha. Com o plugin ativo, clique em **Mapear atendimento**. O Codex ou Claude Code usa uma chamada da sua conta para organizar os fatos confirmados em etapas e apontar dúvidas. Cada etapa mostra o trecho da ficha que serve de referência. O mapa descreve o processo da empresa e não envia mensagens.
