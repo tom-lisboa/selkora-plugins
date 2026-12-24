@@ -10,6 +10,12 @@ O plugin já inclui a conexão, a sincronização da memória e o atendimento do
 4. Digite o código mostrado pelo plugin apenas na aba de **app.selkora.ai** que acabou de abrir. Confirme no computador, escolha a pasta se solicitada e clique em **Autorizar este computador**. Nunca passe o código, senha ou token no chat.
 5. Peça **Verificar a conexão da Selkora**. Confira também o número e as respostas automáticas no WhatsApp da Selkora. O vínculo não ativa o envio. Se a IA já estiver ativa, ela poderá responder.
 
+## Caminho do lead
+
+Na Selkora, abra **Conhecer minha empresa** e confirme a ficha. Com o plugin ativo, clique em **Mapear atendimento**. O Codex ou Claude Code usa uma chamada da sua conta para organizar os fatos confirmados em etapas e apontar dúvidas. Cada etapa mostra o trecho da ficha que serve de referência. O mapa descreve o processo da empresa e não envia mensagens.
+
+Se já usa o plugin, atualize o catálogo e o plugin para a versão 0.4.0 ou posterior e abra uma nova sessão. Confira a conexão antes de iniciar outro vínculo.
+
 ## Enquanto o plugin está ativo
 
 Mantenha o computador acordado, com internet e a sessão do plugin ativa. O cliente pode descarregar o plugin ao fechar a conversa ou entrar em suspensão. Ao iniciar outra sessão, o plugin tenta retomar o vínculo. Não há serviço instalado no sistema. Para revogar o acesso, use **Perfil → Segurança → Computadores conectados**. Se usava o aplicativo independente, verifique a conexão antiga antes de trocar. Ele tem um vínculo separado.

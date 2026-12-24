@@ -1,7 +1,7 @@
 {
   "name": "selkora",
-  "version": "0.3.0",
-  "description": "Vincule o Codex à Selkora e confira o atendente e a memória neste computador.",
+  "version": "0.4.0",
+  "description": "Vincule o Codex à Selkora para sincronizar a memória, mapear o caminho do lead e atender no WhatsApp.",
   "author": {
     "name": "Selkora"
   },
