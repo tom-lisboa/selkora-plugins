@@ -12,7 +12,7 @@ O plugin já inclui a conexão, a sincronização da memória e o atendimento do
 
 ## Radar comercial
 
-A partir da versão 0.5.0, com o backend atualizado e a memória autorizada, peça **Compare Inpasa e Fosnor com a memória da minha empresa**. Se já usa o plugin, atualize o catálogo e o plugin, depois abra uma nova sessão no mesmo computador e provedor. O vínculo salvo é retomado automaticamente. O Codex e o Claude Code mantêm vínculos separados.
+A partir da versão 0.5.1, com o backend atualizado e a memória autorizada, peça **Compare Inpasa e Fosnor com a memória da minha empresa**. Se já usa o plugin, atualize o catálogo e o plugin, depois abra uma nova sessão no mesmo computador e provedor. O vínculo salvo é retomado automaticamente. O Codex e o Claude Code mantêm vínculos separados.
 
 O piloto cobre apenas a ampliação da Inpasa e a rota de transporte da Fosnor (Galvani). Cada análise traz a fonte do INEMA, o que combina com a oferta e o que falta confirmar. O Radar usa sinais da ficha confirmada e dos produtos aprovados com revisão em dia. Rascunhos ficam de fora. Nenhuma consulta envia mensagens ou cria leads no CRM.
 
