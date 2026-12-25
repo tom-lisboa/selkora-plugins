@@ -10,9 +10,15 @@ O plugin já inclui a conexão, a sincronização da memória e o atendimento do
 4. Digite o código mostrado pelo plugin apenas na aba de **app.selkora.ai** que acabou de abrir. Confirme no computador, escolha a pasta se solicitada e clique em **Autorizar este computador**. Nunca passe o código, senha ou token no chat.
 5. Peça **Verificar a conexão da Selkora**. Confira também o número e as respostas automáticas no WhatsApp da Selkora. O vínculo não ativa o envio. Se a IA já estiver ativa, ela poderá responder.
 
+## Chaves do Mac (0.5.3)
+
+Abrir uma conversa ou consultar o Radar não deve pedir a senha das Chaves. O plugin tenta retomar o vínculo em silêncio. Se o macOS bloquear o acesso, o atendimento e a sincronização desse vínculo podem ficar pausados. Peça **Conectar a Selkora** para autorizar o acesso no Mac e depois **Verificar a conexão da Selkora**. Com o vínculo salvo, você não precisa repetir o cadastro. Digite a senha somente na janela do sistema iniciada por você.
+
+Se você já tinha o plugin, atualize o catálogo e o plugin e reinicie o cliente para encerrar sessões antigas.
+
 ## Radar comercial
 
-A partir da versão 0.5.1, com o backend atualizado e a memória autorizada, peça **Compare Inpasa e Fosnor com a memória da minha empresa**. Se já usa o plugin, atualize o catálogo e o plugin, depois abra uma nova sessão no mesmo computador e provedor. O vínculo salvo é retomado automaticamente. O Codex e o Claude Code mantêm vínculos separados.
+A partir da versão 0.5.1, com o backend atualizado e a memória autorizada, peça **Compare Inpasa e Fosnor com a memória da minha empresa**. Se já usa o plugin, atualize o catálogo e o plugin, depois abra uma nova sessão no mesmo computador e provedor. O Codex e o Claude Code mantêm vínculos separados.
 
 O piloto cobre apenas a ampliação da Inpasa e a rota de transporte da Fosnor (Galvani). Cada análise traz a fonte do INEMA, o que combina com a oferta e o que falta confirmar. O Radar usa sinais da ficha confirmada e dos produtos aprovados com revisão em dia. Rascunhos ficam de fora. Nenhuma consulta envia mensagens ou cria leads no CRM.
 

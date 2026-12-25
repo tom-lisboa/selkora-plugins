@@ -1,6 +1,6 @@
 {
   "name": "selkora-windows",
-  "version": "0.5.1",
+  "version": "0.5.3",
   "description": "Vincule o Claude Code à Selkora para consultar o Radar comercial, sincronizar a memória e atender no WhatsApp.",
   "author": {
     "name": "Selkora"
